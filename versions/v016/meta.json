@@ -1,0 +1,6 @@
+{
+  "version": "v016",
+  "created": "2026-12-18T09:52:15",
+  "reason": "v4 (v016): evolution lock + no-changes check + test_model retry",
+  "parent": "v015"
+}

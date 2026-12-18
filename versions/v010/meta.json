@@ -1,0 +1,6 @@
+{
+  "version": "v010",
+  "created": "2026-12-17T23:29:00",
+  "reason": "v010: dedup done goals + ollama timeout 120s + goal-edit hint",
+  "parent": "v009"
+}

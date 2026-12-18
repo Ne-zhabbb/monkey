@@ -1,0 +1,6 @@
+{
+  "version": "v011",
+  "created": "2026-12-18T00:39:57",
+  "reason": "v011: timeout 300 + num_predict 1024 + repeat_penalty 1.15 + anti-loop hint + add_goal dup fix",
+  "parent": "v010"
+}

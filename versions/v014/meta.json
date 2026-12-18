@@ -1,0 +1,6 @@
+{
+  "version": "v014",
+  "created": "2026-12-18T08:43:44",
+  "reason": "v3 (v014): edit_file fallback + topic anti-loop + evolution nudge + goal_done stop",
+  "parent": "v013"
+}

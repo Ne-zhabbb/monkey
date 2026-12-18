@@ -1,0 +1,6 @@
+{
+  "version": "v013",
+  "created": "2026-12-18T02:44:17",
+  "reason": "v2: run_python sandbox + anti-loop + compile check + STOP fix",
+  "parent": "v012"
+}

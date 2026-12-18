@@ -1,0 +1,6 @@
+{
+  "version": "v008",
+  "created": "2026-12-17T19:51:11",
+  "reason": "v008: ollama watchdog + activity watchdog + context pressure",
+  "parent": "v007"
+}

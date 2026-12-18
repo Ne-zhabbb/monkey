@@ -1,0 +1,6 @@
+{
+  "version": "v006",
+  "created": "2026-12-17T11:59:52",
+  "reason": "v006: goals write deny, dedup, typewriter nl, evolution hint",
+  "parent": "v005"
+}

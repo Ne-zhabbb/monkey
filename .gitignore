@@ -1,0 +1,31 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+venv/
+env/
+.env
+.env.local
+*.bak
+*.log
+
+# runtime state — у каждого пользователя своё
+state/
+logs/
+
+# рабочая папка агента — всё игнорим, кроме README и примера-фикстуры
+workspace/*
+!workspace/README.md
+!workspace/tools/
+workspace/tools/*
+!workspace/tools/fetch_rss.py
+
+# служебные версии (локальные)
+versions/_last_good/
+versions/rejected_*/
+
+# OS
+.DS_Store
+Thumbs.db
